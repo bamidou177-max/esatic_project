@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Inscription Concours ESATIC</title>
+</head>
+<body>
+    <h1>Formulaire d'inscription - ESATIC</h1>
+    <form method="post" enctype="multipart/form-data">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Soumettre l'inscription</button>
+    </form>
+</body>
+</html>
